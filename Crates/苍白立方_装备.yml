@@ -1,0 +1,681 @@
+Animation: Knight
+Proximity_Distance: 8
+AnimationVisibilityOption: Proximity
+Material: ENDER_CHEST
+OnlyPlaceable: true
+RewardsDontRepeat: true
+Enchanted: false
+Name: '&b&l编译器&7-&6装备'
+RewardHologram:
+  - '&c你不应该看到这个...哈哈'
+Size: 1
+Lores:
+  - ' '
+KeyCrate:
+  Require: true
+  Material: TRIPWIRE_HOOK
+  MatchName: true
+  MatchLore: true
+  MatchEnchants: false
+  MatchNBT: false
+  Name: '&b&l架构模块&7-&6装备'
+  Enchanted: true
+  Lores:
+    - ' '
+    - '&7拿着它对着相应的编译器右键激活编译器。'
+    - '&7输入&9/warp crates&7传送到抽卡处。'
+    - ' '
+    - '&6⭐ &f苍白立方'
+  Damage: 0
+  Glow: true
+  Amount: 1
+  ItemFlags:
+    - HIDE_ENCHANTS
+ClosedCrateText:
+  - '&b&l编译器&7-&6装备'
+  - '&7(&b左键&f预览奖励内容&7)'
+  - '&7(&b右键&f开始&d编译装备&7)'
+FinalMessage:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6装备'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+FinalMessageToOpener:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6装备'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+ParticleAnimations:
+  '0':
+    type: ENCHANTMENT_TABLE
+    range-x: 1.0
+    range-y: 1.0
+    range-z: 1.0
+    center-x: 0.0
+    center-y: 0.0
+    center-z: 0.0
+    speed: 20.0
+    amount: 16
+    animation: CIRCLE
+Prizes:
+  'reward_001':
+    Material: DIAMOND_HELMET
+    Glow: true
+    Name: '&e钻石头盔 &7[保护II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石头盔 &f(保护II｜耐久II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 5.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_helmet[enchantments={protection:2,unbreaking:2}]'
+    Chance: 5.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_002':
+    Material: DIAMOND_HELMET
+    Glow: true
+    Name: '&e钻石头盔 &7[火焰保护III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石头盔 &f(火焰保护III｜耐久III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_helmet[enchantments={fire_protection:3,unbreaking:3}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_003':
+    Material: DIAMOND_HELMET
+    Glow: true
+    Name: '&e钻石头盔 &7[弹射物保护III｜耐久III｜水下呼吸II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石头盔 &f(弹射物保护III｜耐久III｜水下呼吸II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 3.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_helmet[enchantments={projectile_protection:3,unbreaking:3,respiration:2}]'
+    Chance: 3.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_004':
+    Material: DIAMOND_HELMET
+    Glow: true
+    Name: '&e钻石头盔 &7[爆炸保护IV｜耐久III｜水下呼吸III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石头盔 &f(爆炸保护IV｜耐久III｜水下呼吸III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_helmet[enchantments={blast_protection:4,unbreaking:3,respiration:3}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_005':
+    Material: DIAMOND_HELMET
+    Glow: true
+    Name: '&e钻石头盔 &7[保护IV｜耐久III｜水下速掘I｜水下呼吸III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石头盔 &f(保护IV｜耐久III｜水下速掘I｜水下呼吸III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_helmet[enchantments={protection:4,unbreaking:3,aqua_affinity:1,respiration:3,mending:1}]'
+    Chance: 1.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_006':
+    Material: NETHERITE_HELMET
+    Glow: true
+    Name: '&e下界合金头盔 &7[保护III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金头盔 &f(保护III｜耐久III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_helmet[enchantments={protection:3,unbreaking:3}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_007':
+    Material: NETHERITE_HELMET
+    Glow: true
+    Name: '&e下界合金头盔 &7[火焰保护IV｜耐久III｜水下呼吸II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金头盔 &f(火焰保护IV｜耐久III｜水下呼吸II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_helmet[enchantments={fire_protection:4,unbreaking:3,respiration:2}]'
+    Chance: 2.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_008':
+    Material: NETHERITE_HELMET
+    Glow: true
+    Name: '&e下界合金头盔 &7[爆炸保护IV｜耐久III｜水下呼吸III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金头盔 &f(爆炸保护IV｜耐久III｜水下呼吸III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_helmet[enchantments={blast_protection:4,unbreaking:3,respiration:3}]'
+    Chance: 1.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_009':
+    Material: NETHERITE_HELMET
+    Glow: true
+    Name: '&e下界合金头盔 &7[保护IV｜耐久III｜水下速掘I｜水下呼吸III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金头盔 &f(保护IV｜耐久III｜水下速掘I｜水下呼吸III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_helmet[enchantments={protection:4,unbreaking:3,aqua_affinity:1,respiration:3,mending:1}]'
+    Chance: 1.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_010':
+    Material: DIAMOND_CHESTPLATE
+    Glow: true
+    Name: '&e钻石胸甲 &7[保护II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石胸甲 &f(保护II｜耐久II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 5.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_chestplate[enchantments={protection:2,unbreaking:2}]'
+    Chance: 5.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_011':
+    Material: DIAMOND_CHESTPLATE
+    Glow: true
+    Name: '&e钻石胸甲 &7[火焰保护III｜耐久III｜荆棘I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石胸甲 &f(火焰保护III｜耐久III｜荆棘I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_chestplate[enchantments={fire_protection:3,unbreaking:3,thorns:1}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_012':
+    Material: DIAMOND_CHESTPLATE
+    Glow: true
+    Name: '&e钻石胸甲 &7[弹射物保护III｜耐久III｜荆棘II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石胸甲 &f(弹射物保护III｜耐久III｜荆棘II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 3.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_chestplate[enchantments={projectile_protection:3,unbreaking:3,thorns:2}]'
+    Chance: 3.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_013':
+    Material: DIAMOND_CHESTPLATE
+    Glow: true
+    Name: '&e钻石胸甲 &7[爆炸保护IV｜耐久III｜荆棘II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石胸甲 &f(爆炸保护IV｜耐久III｜荆棘II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_chestplate[enchantments={blast_protection:4,unbreaking:3,thorns:2}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_014':
+    Material: DIAMOND_CHESTPLATE
+    Glow: true
+    Name: '&e钻石胸甲 &7[保护IV｜耐久III｜荆棘III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石胸甲 &f(保护IV｜耐久III｜荆棘III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_chestplate[enchantments={protection:4,unbreaking:3,thorns:3,mending:1}]'
+    Chance: 1.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_015':
+    Material: NETHERITE_CHESTPLATE
+    Glow: true
+    Name: '&e下界合金胸甲 &7[保护III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金胸甲 &f(保护III｜耐久III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_chestplate[enchantments={protection:3,unbreaking:3}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_016':
+    Material: NETHERITE_CHESTPLATE
+    Glow: true
+    Name: '&e下界合金胸甲 &7[火焰保护IV｜耐久III｜荆棘II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金胸甲 &f(火焰保护IV｜耐久III｜荆棘II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_chestplate[enchantments={fire_protection:4,unbreaking:3,thorns:2}]'
+    Chance: 2.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_017':
+    Material: NETHERITE_CHESTPLATE
+    Glow: true
+    Name: '&e下界合金胸甲 &7[爆炸保护IV｜耐久III｜荆棘II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金胸甲 &f(爆炸保护IV｜耐久III｜荆棘II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_chestplate[enchantments={blast_protection:4,unbreaking:3,thorns:2}]'
+    Chance: 1.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_018':
+    Material: NETHERITE_CHESTPLATE
+    Glow: true
+    Name: '&e下界合金胸甲 &7[保护IV｜耐久III｜荆棘III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金胸甲 &f(保护IV｜耐久III｜荆棘III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_chestplate[enchantments={protection:4,unbreaking:3,thorns:3,mending:1}]'
+    Chance: 1.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_019':
+    Material: DIAMOND_LEGGINGS
+    Glow: true
+    Name: '&e钻石护腿 &7[保护II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石护腿 &f(保护II｜耐久II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 5.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_leggings[enchantments={protection:2,unbreaking:2}]'
+    Chance: 5.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_020':
+    Material: DIAMOND_LEGGINGS
+    Glow: true
+    Name: '&e钻石护腿 &7[火焰保护III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石护腿 &f(火焰保护III｜耐久III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_leggings[enchantments={fire_protection:3,unbreaking:3}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_021':
+    Material: DIAMOND_LEGGINGS
+    Glow: true
+    Name: '&e钻石护腿 &7[弹射物保护III｜耐久III｜迅捷潜行I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石护腿 &f(弹射物保护III｜耐久III｜迅捷潜行I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 3.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_leggings[enchantments={projectile_protection:3,unbreaking:3,swift_sneak:1}]'
+    Chance: 3.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_022':
+    Material: DIAMOND_LEGGINGS
+    Glow: true
+    Name: '&e钻石护腿 &7[爆炸保护IV｜耐久III｜迅捷潜行II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石护腿 &f(爆炸保护IV｜耐久III｜迅捷潜行II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_leggings[enchantments={blast_protection:4,unbreaking:3,swift_sneak:2}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_023':
+    Material: DIAMOND_LEGGINGS
+    Glow: true
+    Name: '&e钻石护腿 &7[保护IV｜耐久III｜迅捷潜行III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石护腿 &f(保护IV｜耐久III｜迅捷潜行III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_leggings[enchantments={protection:4,unbreaking:3,swift_sneak:3,mending:1}]'
+    Chance: 1.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_024':
+    Material: NETHERITE_LEGGINGS
+    Glow: true
+    Name: '&e下界合金护腿 &7[保护III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金护腿 &f(保护III｜耐久III)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_leggings[enchantments={protection:3,unbreaking:3}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_025':
+    Material: NETHERITE_LEGGINGS
+    Glow: true
+    Name: '&e下界合金护腿 &7[火焰保护IV｜耐久III｜迅捷潜行II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金护腿 &f(火焰保护IV｜耐久III｜迅捷潜行II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_leggings[enchantments={fire_protection:4,unbreaking:3,swift_sneak:2}]'
+    Chance: 2.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_026':
+    Material: NETHERITE_LEGGINGS
+    Glow: true
+    Name: '&e下界合金护腿 &7[爆炸保护IV｜耐久III｜迅捷潜行II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金护腿 &f(爆炸保护IV｜耐久III｜迅捷潜行II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_leggings[enchantments={blast_protection:4,unbreaking:3,swift_sneak:2}]'
+    Chance: 1.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_027':
+    Material: NETHERITE_LEGGINGS
+    Glow: true
+    Name: '&e下界合金护腿 &7[保护IV｜耐久III｜迅捷潜行III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金护腿 &f(保护IV｜耐久III｜迅捷潜行III｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_leggings[enchantments={protection:4,unbreaking:3,swift_sneak:3,mending:1}]'
+    Chance: 1.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_028':
+    Material: DIAMOND_BOOTS
+    Glow: true
+    Name: '&e钻石靴子 &7[保护II｜耐久II｜摔落缓冲II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石靴子 &f(保护II｜耐久II｜摔落缓冲II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 5.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_boots[enchantments={protection:2,unbreaking:2,feather_falling:2}]'
+    Chance: 5.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_029':
+    Material: DIAMOND_BOOTS
+    Glow: true
+    Name: '&e钻石靴子 &7[火焰保护III｜耐久III｜摔落缓冲IV]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石靴子 &f(火焰保护III｜耐久III｜摔落缓冲IV)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_boots[enchantments={fire_protection:3,unbreaking:3,feather_falling:4}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_030':
+    Material: DIAMOND_BOOTS
+    Glow: true
+    Name: '&e钻石靴子 &7[弹射物保护III｜耐久III｜冰霜行者II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石靴子 &f(弹射物保护III｜耐久III｜冰霜行者II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 3.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_boots[enchantments={projectile_protection:3,unbreaking:3,frost_walker:2}]'
+    Chance: 3.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_031':
+    Material: DIAMOND_BOOTS
+    Glow: true
+    Name: '&e钻石靴子 &7[爆炸保护IV｜耐久III｜灵魂疾走II｜摔落缓冲IV]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石靴子 &f(爆炸保护IV｜耐久III｜灵魂疾走II｜摔落缓冲IV)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_boots[enchantments={blast_protection:4,unbreaking:3,soul_speed:2,feather_falling:4}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_032':
+    Material: DIAMOND_BOOTS
+    Glow: true
+    Name: '&e钻石靴子 &7[保护IV｜耐久III｜深海探索者III｜摔落缓冲IV｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石靴子 &f(保护IV｜耐久III｜深海探索者III｜摔落缓冲IV｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_boots[enchantments={protection:4,unbreaking:3,depth_strider:3,feather_falling:4,mending:1}]'
+    Chance: 1.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_033':
+    Material: NETHERITE_BOOTS
+    Glow: true
+    Name: '&e下界合金靴子 &7[保护III｜耐久III｜摔落缓冲IV]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金靴子 &f(保护III｜耐久III｜摔落缓冲IV)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_boots[enchantments={protection:3,unbreaking:3,feather_falling:4}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_034':
+    Material: NETHERITE_BOOTS
+    Glow: true
+    Name: '&e下界合金靴子 &7[火焰保护IV｜耐久III｜冰霜行者II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金靴子 &f(火焰保护IV｜耐久III｜冰霜行者II)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 2.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_boots[enchantments={fire_protection:4,unbreaking:3,frost_walker:2}]'
+    Chance: 2.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_035':
+    Material: NETHERITE_BOOTS
+    Glow: true
+    Name: '&e下界合金靴子 &7[爆炸保护IV｜耐久III｜灵魂疾走II｜摔落缓冲IV]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金靴子 &f(爆炸保护IV｜耐久III｜灵魂疾走II｜摔落缓冲IV)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_boots[enchantments={blast_protection:4,unbreaking:3,soul_speed:2,feather_falling:4}]'
+    Chance: 1.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_036':
+    Material: NETHERITE_BOOTS
+    Glow: true
+    Name: '&e下界合金靴子 &7[保护IV｜耐久III｜深海探索者III｜摔落缓冲IV｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金靴子 &f(保护IV｜耐久III｜深海探索者III｜摔落缓冲IV｜经验修补I)'
+    PreviewLores:
+      - '&7一件装备'
+      - ''
+      - '&7概率： 1.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_boots[enchantments={protection:4,unbreaking:3,depth_strider:3,feather_falling:4,mending:1}]'
+    Chance: 1.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+Glow: false
+Amount: 1
+MessagesToPlayer: []
+PrizeSize: 0
+CommandOnCratePlace: []
+Damage: 0
+NBTtags: ''

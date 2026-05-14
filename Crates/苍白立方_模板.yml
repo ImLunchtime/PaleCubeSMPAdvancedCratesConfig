@@ -1,0 +1,121 @@
+Animation: Knight
+# It is recommended to copy the crate file of which crate you wish to edit, as some animations have unique to them configurations
+Proximity_Distance: 8 # How close to the crate does the crate disappear for the user(not including the crate opener)
+AnimationVisibilityOption: Proximity
+# What should be the settings for animation see-ability?
+# "Individual" - Only the opener of the crate sees the animation.
+# "All" - Everyone sees the animation.
+# "Proximity" - if a player comes too close to the crate (distance set with Proximity_Distance configuration) the animation disappears (except for the opener of the crate),
+# Otherwise everyone can see the animation. Useful so multiple people can open crates at the same time and still see what other players are receiving
+# OnlyPlaceableAtLocations: #This makes it so users can't place down crates anywhere expect in these coordinates
+#  - "-270,78,-2"
+Material: ENDER_CHEST
+OnlyPlaceable: true
+RewardsDontRepeat: true
+Enchanted: false
+Name: '&b&l编译器&7-&6附魔书&r&a（保护）'
+RewardHologram:
+- '&c你不应该看到这个...哈哈'
+Size: 1 # Crate size, which means the number of rewards that will be given to the player. The rewards are randomly selected out of all rewards, counting in chances.
+Lores:
+- ' '
+KeyCrate:
+  Require: true
+  Material: TRIPWIRE_HOOK
+  MatchName: true
+  MatchLore: true
+  MatchEnchants: false
+  MatchNBT: false # on crate opening check if the players key has the proper nbt tags as the configured key
+  Name: '&b&l架构模块&7-&6附魔书&r&a（保护）'
+  Enchanted: true
+  Lores:
+  - ' '
+  - '&7拿着它对着相应的编译器右键激活编译器。'
+  - '&7输入&9/warp crates&7传送到抽卡处。'
+  - ' '
+  - '&6⭐ &f苍白立方'
+  Damage: 0
+  Glow: true
+  Amount: 1
+  ItemFlags:
+  - HIDE_ENCHANTS
+ClosedCrateText:
+- '&b&l编译器&7-&6附魔书&r&a（保护）'
+- '&7(&b左键&f预览奖励内容&7)'
+- '&7(&b右键&f开始&d编译模块&7)'
+FinalMessage: # You should adjust the count of coloredRewards according to the crate size.
+  - '&b&l苍白立方模块编译&f: &a{player_name} &f单抽 &f了一个 &b&l模块&7-&6附魔书&r&a（保护）'
+  - '&5&l普通奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&d2: &f{ColoredReward:2}'
+  - '&d3: &f{ColoredReward:3}'
+  - '&d4: &f{ColoredReward:4}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+FinalMessageToOpener: # You should set this to the same as FinalMessage
+  - '&b&l苍白立方编译&f: &a{player_name} &f单抽 &f了一个 &b&l模块&7-&6附魔书&r&a（保护）'
+  - '&5&l普通奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&d2: &f{ColoredReward:2}'
+  - '&d3: &f{ColoredReward:3}'
+  - '&d4: &f{ColoredReward:4}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+ParticleAnimations:
+  '0':
+    type: ENCHANTMENT_TABLE
+    range-x: 1.0
+    range-y: 1.0
+    range-z: 1.0
+    center-x: 0.0
+    center-y: 0.0
+    center-z: 0.0
+    speed: 20.0
+    amount: 16
+    animation: CIRCLE
+Prizes:
+  'SharpnessV':
+    Material: ENCHANTED_BOOK
+    Glow: true
+    Name: '&b锋利V'
+    GiveConfiguratedItem: false
+    PreviewName: '&e附魔书（锋利V）'
+    PreviewLores:
+    - '&7一本附魔书'
+    - ''
+    - '&7概率： 100%'
+    Commands:
+    - 'minecraft:give {player_name} netherite_axe[enchantments={sharpness:5}]'
+    Chance: 100 # Percentage. This setup is 100%.
+    Amount: 1
+    ItemFlags:
+    - HIDE_ENCHANTS
+    LinkedRewards: []
+    Damage: 0
+  '10000': # Sample item
+    Material: EMERALD
+    Glow: true
+    Name: '&a&l$10,000 Balance'
+    GiveConfiguratedItem: false
+    PreviewName: '&a&l$10,000 Balance (x1)'
+    PreviewLores:
+    - '&7Receive $10,000 right into your account'
+    - ''
+    - '&7Chance: 8.33%'
+    Commands:
+    - eco give {player_name} 10000
+    Chance: 8.33
+    Amount: 1
+    ItemFlags:
+    - HIDE_ENCHANTS
+    LinkedRewards: []
+    Damage: 0
+    NBTtags: '{DataVersion:4671,components:{"minecraft:custom_name":{extra:[{bold:1b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"$10,000
+      Balance",underlined:0b}],text:""},"minecraft:enchantments":{"minecraft:thorns":1},"minecraft:tooltip_display":{hidden_components:["minecraft:enchantments"]}},count:1,id:"minecraft:emerald"}'
+Glow: false
+Amount: 1
+MessagesToPlayer: []
+PrizeSize: 0
+CommandOnCratePlace: []
+Damage: 0
+NBTtags: ''

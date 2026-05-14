@@ -1,0 +1,766 @@
+Animation: Knight
+Proximity_Distance: 8
+AnimationVisibilityOption: Proximity
+Material: ENDER_CHEST
+OnlyPlaceable: true
+RewardsDontRepeat: true
+Enchanted: false
+Name: '&b&l编译器&7-&6工具'
+RewardHologram:
+  - '&c你不应该看到这个...哈哈'
+Size: 1
+Lores:
+  - ' '
+KeyCrate:
+  Require: true
+  Material: TRIPWIRE_HOOK
+  MatchName: true
+  MatchLore: true
+  MatchEnchants: false
+  MatchNBT: false
+  Name: '&b&l架构模块&7-&6工具'
+  Enchanted: true
+  Lores:
+    - ' '
+    - '&7拿着它对着相应的编译器右键激活编译器。'
+    - '&7输入&9/warp crates&7传送到抽卡处。'
+    - ' '
+    - '&6⭐ &f苍白立方'
+  Damage: 0
+  Glow: true
+  Amount: 1
+  ItemFlags:
+    - HIDE_ENCHANTS
+ClosedCrateText:
+  - '&b&l编译器&7-&6工具'
+  - '&7(&b左键&f预览奖励内容&7)'
+  - '&7(&b右键&f开始&d编译工具&7)'
+FinalMessage:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6工具'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+FinalMessageToOpener:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6工具'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+ParticleAnimations:
+  '0':
+    type: ENCHANTMENT_TABLE
+    range-x: 1.0
+    range-y: 1.0
+    range-z: 1.0
+    center-x: 0.0
+    center-y: 0.0
+    center-z: 0.0
+    speed: 20.0
+    amount: 16
+    animation: CIRCLE
+Prizes:
+  'reward_001':
+    Material: DIAMOND_PICKAXE
+    Glow: true
+    Name: '&e钻石镐 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石镐 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 5.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_pickaxe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 5.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_002':
+    Material: DIAMOND_PICKAXE
+    Glow: true
+    Name: '&e钻石镐 &7[效率II｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石镐 &f(效率II｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_pickaxe[enchantments={efficiency:2,fortune:1}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_003':
+    Material: DIAMOND_PICKAXE
+    Glow: true
+    Name: '&e钻石镐 &7[效率III｜精准采集I｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石镐 &f(效率III｜精准采集I｜耐久II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_pickaxe[enchantments={efficiency:3,silk_touch:1,unbreaking:2}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_004':
+    Material: DIAMOND_PICKAXE
+    Glow: true
+    Name: '&e钻石镐 &7[效率IV｜耐久III｜时运II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石镐 &f(效率IV｜耐久III｜时运II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_pickaxe[enchantments={efficiency:4,unbreaking:3,fortune:2}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_005':
+    Material: DIAMOND_PICKAXE
+    Glow: true
+    Name: '&e钻石镐 &7[效率V｜耐久III｜时运III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石镐 &f(效率V｜耐久III｜时运III｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_pickaxe[enchantments={efficiency:5,unbreaking:3,fortune:3,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_006':
+    Material: NETHERITE_PICKAXE
+    Glow: true
+    Name: '&e下界合金镐 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金镐 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_pickaxe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_007':
+    Material: NETHERITE_PICKAXE
+    Glow: true
+    Name: '&e下界合金镐 &7[效率II｜精准采集I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金镐 &f(效率II｜精准采集I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_pickaxe[enchantments={efficiency:2,silk_touch:1}]'
+    Chance: 1.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_008':
+    Material: NETHERITE_PICKAXE
+    Glow: true
+    Name: '&e下界合金镐 &7[效率IV｜耐久III｜时运II｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金镐 &f(效率IV｜耐久III｜时运II｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.2%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_pickaxe[enchantments={efficiency:4,unbreaking:3,fortune:2,mending:1}]'
+    Chance: 1.2
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_009':
+    Material: NETHERITE_PICKAXE
+    Glow: true
+    Name: '&e下界合金镐 &7[效率V｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金镐 &f(效率V｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_pickaxe[enchantments={efficiency:5,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_010':
+    Material: DIAMOND_AXE
+    Glow: true
+    Name: '&e钻石斧 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石斧 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 5.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_axe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 5.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_011':
+    Material: DIAMOND_AXE
+    Glow: true
+    Name: '&e钻石斧 &7[效率I｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石斧 &f(效率I｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_axe[enchantments={efficiency:1,fortune:1}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_012':
+    Material: DIAMOND_AXE
+    Glow: true
+    Name: '&e钻石斧 &7[效率II｜精准采集I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石斧 &f(效率II｜精准采集I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_axe[enchantments={efficiency:2,silk_touch:1}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_013':
+    Material: DIAMOND_AXE
+    Glow: true
+    Name: '&e钻石斧 &7[效率III｜耐久III｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石斧 &f(效率III｜耐久III｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_axe[enchantments={efficiency:3,unbreaking:3,fortune:1}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_014':
+    Material: DIAMOND_AXE
+    Glow: true
+    Name: '&e钻石斧 &7[效率V｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石斧 &f(效率V｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_axe[enchantments={efficiency:5,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_015':
+    Material: NETHERITE_AXE
+    Glow: true
+    Name: '&e下界合金斧 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金斧 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_axe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_016':
+    Material: NETHERITE_AXE
+    Glow: true
+    Name: '&e下界合金斧 &7[效率II｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金斧 &f(效率II｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_axe[enchantments={efficiency:2,fortune:1}]'
+    Chance: 1.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_017':
+    Material: NETHERITE_AXE
+    Glow: true
+    Name: '&e下界合金斧 &7[效率III｜耐久III｜精准采集I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金斧 &f(效率III｜耐久III｜精准采集I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.2%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_axe[enchantments={efficiency:3,unbreaking:3,silk_touch:1}]'
+    Chance: 1.2
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_018':
+    Material: NETHERITE_AXE
+    Glow: true
+    Name: '&e下界合金斧 &7[效率IV｜耐久III｜时运II｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金斧 &f(效率IV｜耐久III｜时运II｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_axe[enchantments={efficiency:4,unbreaking:3,fortune:2,mending:1}]'
+    Chance: 0.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_019':
+    Material: DIAMOND_SHOVEL
+    Glow: true
+    Name: '&e钻石铲 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石铲 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 5.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_shovel[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 5.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_020':
+    Material: DIAMOND_SHOVEL
+    Glow: true
+    Name: '&e钻石铲 &7[效率I｜精准采集I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石铲 &f(效率I｜精准采集I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_shovel[enchantments={efficiency:1,silk_touch:1}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_021':
+    Material: DIAMOND_SHOVEL
+    Glow: true
+    Name: '&e钻石铲 &7[效率II｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石铲 &f(效率II｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_shovel[enchantments={efficiency:2,fortune:1}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_022':
+    Material: DIAMOND_SHOVEL
+    Glow: true
+    Name: '&e钻石铲 &7[效率III｜耐久III｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石铲 &f(效率III｜耐久III｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_shovel[enchantments={efficiency:3,unbreaking:3,fortune:1}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_023':
+    Material: DIAMOND_SHOVEL
+    Glow: true
+    Name: '&e钻石铲 &7[效率V｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石铲 &f(效率V｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_shovel[enchantments={efficiency:5,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_024':
+    Material: NETHERITE_SHOVEL
+    Glow: true
+    Name: '&e下界合金铲 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金铲 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_shovel[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_025':
+    Material: NETHERITE_SHOVEL
+    Glow: true
+    Name: '&e下界合金铲 &7[效率II｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金铲 &f(效率II｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_shovel[enchantments={efficiency:2,fortune:1}]'
+    Chance: 1.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_026':
+    Material: NETHERITE_SHOVEL
+    Glow: true
+    Name: '&e下界合金铲 &7[效率III｜精准采集I｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金铲 &f(效率III｜精准采集I｜耐久II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.2%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_shovel[enchantments={efficiency:3,silk_touch:1,unbreaking:2}]'
+    Chance: 1.2
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_027':
+    Material: NETHERITE_SHOVEL
+    Glow: true
+    Name: '&e下界合金铲 &7[效率IV｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金铲 &f(效率IV｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_shovel[enchantments={efficiency:4,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_028':
+    Material: DIAMOND_HOE
+    Glow: true
+    Name: '&e钻石锄 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石锄 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 5.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_hoe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 5.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_029':
+    Material: DIAMOND_HOE
+    Glow: true
+    Name: '&e钻石锄 &7[效率I｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石锄 &f(效率I｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_hoe[enchantments={efficiency:1,fortune:1}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_030':
+    Material: DIAMOND_HOE
+    Glow: true
+    Name: '&e钻石锄 &7[效率II｜精准采集I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石锄 &f(效率II｜精准采集I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_hoe[enchantments={efficiency:2,silk_touch:1}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_031':
+    Material: DIAMOND_HOE
+    Glow: true
+    Name: '&e钻石锄 &7[效率III｜耐久III｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石锄 &f(效率III｜耐久III｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_hoe[enchantments={efficiency:3,unbreaking:3,fortune:1}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_032':
+    Material: DIAMOND_HOE
+    Glow: true
+    Name: '&e钻石锄 &7[效率IV｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石锄 &f(效率IV｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_hoe[enchantments={efficiency:4,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_033':
+    Material: NETHERITE_HOE
+    Glow: true
+    Name: '&e下界合金锄 &7[效率I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金锄 &f(效率I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_hoe[enchantments={efficiency:1,unbreaking:1}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_034':
+    Material: NETHERITE_HOE
+    Glow: true
+    Name: '&e下界合金锄 &7[效率II｜时运I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金锄 &f(效率II｜时运I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_hoe[enchantments={efficiency:2,fortune:1}]'
+    Chance: 1.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_035':
+    Material: NETHERITE_HOE
+    Glow: true
+    Name: '&e下界合金锄 &7[效率III｜精准采集I｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金锄 &f(效率III｜精准采集I｜耐久II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 1.2%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_hoe[enchantments={efficiency:3,silk_touch:1,unbreaking:2}]'
+    Chance: 1.2
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_036':
+    Material: NETHERITE_HOE
+    Glow: true
+    Name: '&e下界合金锄 &7[效率IV｜耐久III｜精准采集I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金锄 &f(效率IV｜耐久III｜精准采集I｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 0.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_hoe[enchantments={efficiency:4,unbreaking:3,silk_touch:1,mending:1}]'
+    Chance: 0.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_037':
+    Material: FISHING_ROD
+    Glow: true
+    Name: '&e钓鱼竿 &7[饵钓I｜耐久I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钓鱼竿 &f(饵钓I｜耐久I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 6.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:fishing_rod[enchantments={lure:1,unbreaking:1}]'
+    Chance: 6.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_038':
+    Material: FISHING_ROD
+    Glow: true
+    Name: '&e钓鱼竿 &7[饵钓I｜海之眷顾I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钓鱼竿 &f(饵钓I｜海之眷顾I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 5.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:fishing_rod[enchantments={lure:1,luck_of_the_sea:1}]'
+    Chance: 5.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_039':
+    Material: FISHING_ROD
+    Glow: true
+    Name: '&e钓鱼竿 &7[饵钓II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钓鱼竿 &f(饵钓II｜耐久II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 4.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:fishing_rod[enchantments={lure:2,unbreaking:2}]'
+    Chance: 4.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_040':
+    Material: FISHING_ROD
+    Glow: true
+    Name: '&e钓鱼竿 &7[饵钓II｜海之眷顾II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钓鱼竿 &f(饵钓II｜海之眷顾II)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 3.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:fishing_rod[enchantments={lure:2,luck_of_the_sea:2}]'
+    Chance: 3.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_041':
+    Material: FISHING_ROD
+    Glow: true
+    Name: '&e钓鱼竿 &7[饵钓III｜耐久III｜海之眷顾III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钓鱼竿 &f(饵钓III｜耐久III｜海之眷顾III｜经验修补I)'
+    PreviewLores:
+      - '&7一件工具'
+      - ''
+      - '&7概率： 2.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:fishing_rod[enchantments={lure:3,unbreaking:3,luck_of_the_sea:3,mending:1}]'
+    Chance: 2.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+Glow: false
+Amount: 1
+MessagesToPlayer: []
+PrizeSize: 0
+CommandOnCratePlace: []
+Damage: 0
+NBTtags: ''

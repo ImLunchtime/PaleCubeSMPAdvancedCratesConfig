@@ -1,0 +1,666 @@
+Animation: Knight
+Proximity_Distance: 8
+AnimationVisibilityOption: Proximity
+Material: ENDER_CHEST
+OnlyPlaceable: true
+RewardsDontRepeat: true
+Enchanted: false
+Name: '&b&l编译器&7-&6武器'
+RewardHologram:
+  - '&c你不应该看到这个...哈哈'
+Size: 2
+Lores:
+  - ' '
+KeyCrate:
+  Require: true
+  Material: TRIPWIRE_HOOK
+  MatchName: true
+  MatchLore: true
+  MatchEnchants: false
+  MatchNBT: false
+  Name: '&b&l架构模块&7-&6武器'
+  Enchanted: true
+  Lores:
+    - ' '
+    - '&7拿着它对着相应的编译器右键激活编译器。'
+    - '&7输入&9/warp crates&7传送到抽卡处。'
+    - ' '
+    - '&6⭐ &f苍白立方'
+  Damage: 0
+  Glow: true
+  Amount: 1
+  ItemFlags:
+    - HIDE_ENCHANTS
+ClosedCrateText:
+  - '&b&l编译器&7-&6武器'
+  - '&7(&b左键&f预览奖励内容&7)'
+  - '&7(&b右键&f开始&d编译武器&7)'
+FinalMessage:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6武器'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&d2: &f{ColoredReward:2}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+FinalMessageToOpener:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6武器'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&d2: &f{ColoredReward:2}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+ParticleAnimations:
+  '0':
+    type: ENCHANTMENT_TABLE
+    range-x: 1.0
+    range-y: 1.0
+    range-z: 1.0
+    center-x: 0.0
+    center-y: 0.0
+    center-z: 0.0
+    speed: 20.0
+    amount: 16
+    animation: CIRCLE
+Prizes:
+  'reward_001':
+    Material: DIAMOND_SWORD
+    Glow: true
+    Name: '&e钻石剑 &7[锋利II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石剑 &f(锋利II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 5.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_sword[enchantments={sharpness:2,unbreaking:2}]'
+    Chance: 5.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_002':
+    Material: DIAMOND_SWORD
+    Glow: true
+    Name: '&e钻石剑 &7[锋利III｜火焰附加I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石剑 &f(锋利III｜火焰附加I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 4.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_sword[enchantments={sharpness:3,fire_aspect:1}]'
+    Chance: 4.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_003':
+    Material: DIAMOND_SWORD
+    Glow: true
+    Name: '&e钻石剑 &7[锋利III｜耐久III｜横扫之刃II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石剑 &f(锋利III｜耐久III｜横扫之刃II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.7%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_sword[enchantments={sharpness:3,unbreaking:3,sweeping_edge:2}]'
+    Chance: 2.7
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_004':
+    Material: DIAMOND_SWORD
+    Glow: true
+    Name: '&e钻石剑 &7[锋利IV｜耐久III｜火焰附加II｜抢夺II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石剑 &f(锋利IV｜耐久III｜火焰附加II｜抢夺II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_sword[enchantments={sharpness:4,unbreaking:3,fire_aspect:2,looting:2}]'
+    Chance: 2.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_005':
+    Material: DIAMOND_SWORD
+    Glow: true
+    Name: '&e钻石剑 &7[锋利V｜耐久III｜横扫之刃III｜抢夺III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石剑 &f(锋利V｜耐久III｜横扫之刃III｜抢夺III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.3%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_sword[enchantments={sharpness:5,unbreaking:3,sweeping_edge:3,looting:3,mending:1}]'
+    Chance: 1.3
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_006':
+    Material: NETHERITE_SWORD
+    Glow: true
+    Name: '&e下界合金剑 &7[锋利III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金剑 &f(锋利III｜耐久III)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_sword[enchantments={sharpness:3,unbreaking:3}]'
+    Chance: 2.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_007':
+    Material: NETHERITE_SWORD
+    Glow: true
+    Name: '&e下界合金剑 &7[锋利IV｜火焰附加II｜横扫之刃II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金剑 &f(锋利IV｜火焰附加II｜横扫之刃II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_sword[enchantments={sharpness:4,fire_aspect:2,sweeping_edge:2}]'
+    Chance: 2.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_008':
+    Material: NETHERITE_SWORD
+    Glow: true
+    Name: '&e下界合金剑 &7[锋利V｜耐久III｜抢夺II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金剑 &f(锋利V｜耐久III｜抢夺II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_sword[enchantments={sharpness:5,unbreaking:3,looting:2}]'
+    Chance: 1.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_009':
+    Material: NETHERITE_SWORD
+    Glow: true
+    Name: '&e下界合金剑 &7[锋利V｜耐久III｜火焰附加II｜横扫之刃III｜抢夺III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金剑 &f(锋利V｜耐久III｜火焰附加II｜横扫之刃III｜抢夺III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_sword[enchantments={sharpness:5,unbreaking:3,fire_aspect:2,sweeping_edge:3,looting:3,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_010':
+    Material: DIAMOND_SPEAR
+    Glow: true
+    Name: '&e钻石长矛 &7[锋利II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石长矛 &f(锋利II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_spear[enchantments={sharpness:2,unbreaking:2}]'
+    Chance: 3.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_011':
+    Material: DIAMOND_SPEAR
+    Glow: true
+    Name: '&e钻石长矛 &7[锋利III｜突刺I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石长矛 &f(锋利III｜突刺I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_spear[enchantments={sharpness:3,lunge:1}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_012':
+    Material: DIAMOND_SPEAR
+    Glow: true
+    Name: '&e钻石长矛 &7[锋利III｜耐久III｜火焰附加I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石长矛 &f(锋利III｜耐久III｜火焰附加I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_spear[enchantments={sharpness:3,unbreaking:3,fire_aspect:1}]'
+    Chance: 2.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_013':
+    Material: DIAMOND_SPEAR
+    Glow: true
+    Name: '&e钻石长矛 &7[锋利IV｜耐久III｜突刺II｜抢夺II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石长矛 &f(锋利IV｜耐久III｜突刺II｜抢夺II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_spear[enchantments={sharpness:4,unbreaking:3,lunge:2,looting:2}]'
+    Chance: 2.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_014':
+    Material: DIAMOND_SPEAR
+    Glow: true
+    Name: '&e钻石长矛 &7[锋利V｜耐久III｜突刺III｜火焰附加II｜抢夺III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e钻石长矛 &f(锋利V｜耐久III｜突刺III｜火焰附加II｜抢夺III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:diamond_spear[enchantments={sharpness:5,unbreaking:3,lunge:3,fire_aspect:2,looting:3,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_015':
+    Material: NETHERITE_SPEAR
+    Glow: true
+    Name: '&e下界合金长矛 &7[锋利III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金长矛 &f(锋利III｜耐久III)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_spear[enchantments={sharpness:3,unbreaking:3}]'
+    Chance: 1.6
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_016':
+    Material: NETHERITE_SPEAR
+    Glow: true
+    Name: '&e下界合金长矛 &7[锋利IV｜突刺II｜火焰附加I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金长矛 &f(锋利IV｜突刺II｜火焰附加I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.3%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_spear[enchantments={sharpness:4,lunge:2,fire_aspect:1}]'
+    Chance: 1.3
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_017':
+    Material: NETHERITE_SPEAR
+    Glow: true
+    Name: '&e下界合金长矛 &7[锋利V｜耐久III｜突刺III｜抢夺II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金长矛 &f(锋利V｜耐久III｜突刺III｜抢夺II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_spear[enchantments={sharpness:5,unbreaking:3,lunge:3,looting:2}]'
+    Chance: 1.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_018':
+    Material: NETHERITE_SPEAR
+    Glow: true
+    Name: '&e下界合金长矛 &7[锋利V｜耐久III｜突刺III｜火焰附加II｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界合金长矛 &f(锋利V｜耐久III｜突刺III｜火焰附加II｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:netherite_spear[enchantments={sharpness:5,unbreaking:3,lunge:3,fire_aspect:2,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_019':
+    Material: BOW
+    Glow: true
+    Name: '&e弓 &7[力量II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弓 &f(力量II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 4.3%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:bow[enchantments={power:2,unbreaking:2}]'
+    Chance: 4.3
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_020':
+    Material: BOW
+    Glow: true
+    Name: '&e弓 &7[力量III｜冲击I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弓 &f(力量III｜冲击I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:bow[enchantments={power:3,punch:1}]'
+    Chance: 3.6
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_021':
+    Material: BOW
+    Glow: true
+    Name: '&e弓 &7[力量IV｜火矢I｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弓 &f(力量IV｜火矢I｜耐久III)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:bow[enchantments={power:4,flame:1,unbreaking:3}]'
+    Chance: 3.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_022':
+    Material: BOW
+    Glow: true
+    Name: '&e弓 &7[力量IV｜冲击II｜无限I｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弓 &f(力量IV｜冲击II｜无限I｜耐久III)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:bow[enchantments={power:4,punch:2,infinity:1,unbreaking:3}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_023':
+    Material: BOW
+    Glow: true
+    Name: '&e弓 &7[力量V｜耐久III｜火矢I｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弓 &f(力量V｜耐久III｜火矢I｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.2%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:bow[enchantments={power:5,unbreaking:3,flame:1,mending:1}]'
+    Chance: 2.2
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_024':
+    Material: CROSSBOW
+    Glow: true
+    Name: '&e弩 &7[穿透II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弩 &f(穿透II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:crossbow[enchantments={piercing:2,unbreaking:2}]'
+    Chance: 3.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_025':
+    Material: CROSSBOW
+    Glow: true
+    Name: '&e弩 &7[多重射击I｜快速装填II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弩 &f(多重射击I｜快速装填II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.1%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:crossbow[enchantments={multishot:1,quick_charge:2}]'
+    Chance: 3.1
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_026':
+    Material: CROSSBOW
+    Glow: true
+    Name: '&e弩 &7[穿透IV｜快速装填III｜耐久III]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弩 &f(穿透IV｜快速装填III｜耐久III)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:crossbow[enchantments={piercing:4,quick_charge:3,unbreaking:3}]'
+    Chance: 2.8
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_027':
+    Material: CROSSBOW
+    Glow: true
+    Name: '&e弩 &7[多重射击I｜快速装填III｜耐久III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e弩 &f(多重射击I｜快速装填III｜耐久III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:crossbow[enchantments={multishot:1,quick_charge:3,unbreaking:3,mending:1}]'
+    Chance: 2.6
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_028':
+    Material: MACE
+    Glow: true
+    Name: '&e重锤 &7[致密II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤 &f(致密II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:mace[enchantments={density:2,unbreaking:2}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_029':
+    Material: MACE
+    Glow: true
+    Name: '&e重锤 &7[破甲II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤 &f(破甲II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:mace[enchantments={breach:2,unbreaking:2}]'
+    Chance: 0.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_030':
+    Material: MACE
+    Glow: true
+    Name: '&e重锤 &7[致密V｜耐久III｜风暴II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤 &f(致密V｜耐久III｜风暴II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:mace[enchantments={density:5,unbreaking:3,wind_burst:2}]'
+    Chance: 0.6
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_031':
+    Material: MACE
+    Glow: true
+    Name: '&e重锤 &7[破甲IV｜耐久III｜风暴III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤 &f(破甲IV｜耐久III｜风暴III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 0.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:mace[enchantments={breach:4,unbreaking:3,wind_burst:3,mending:1}]'
+    Chance: 0.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_032':
+    Material: TRIDENT
+    Glow: true
+    Name: '&e三叉戟 &7[穿刺II｜耐久II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e三叉戟 &f(穿刺II｜耐久II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 3.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:trident[enchantments={impaling:2,unbreaking:2}]'
+    Chance: 3.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_033':
+    Material: TRIDENT
+    Glow: true
+    Name: '&e三叉戟 &7[穿刺III｜忠诚II]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e三叉戟 &f(穿刺III｜忠诚II)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:trident[enchantments={impaling:3,loyalty:2}]'
+    Chance: 2.6
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_034':
+    Material: TRIDENT
+    Glow: true
+    Name: '&e三叉戟 &7[穿刺IV｜耐久III｜忠诚III｜引雷I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e三叉戟 &f(穿刺IV｜耐久III｜忠诚III｜引雷I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 2.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:trident[enchantments={impaling:4,unbreaking:3,loyalty:3,channeling:1}]'
+    Chance: 2.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_035':
+    Material: TRIDENT
+    Glow: true
+    Name: '&e三叉戟 &7[穿刺V｜耐久III｜激流III｜经验修补I]'
+    GiveConfiguratedItem: false
+    PreviewName: '&e三叉戟 &f(穿刺V｜耐久III｜激流III｜经验修补I)'
+    PreviewLores:
+      - '&7一把武器'
+      - ''
+      - '&7概率： 1.0%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:trident[enchantments={impaling:5,unbreaking:3,riptide:3,mending:1}]'
+    Chance: 1.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+Glow: false
+Amount: 1
+MessagesToPlayer: []
+PrizeSize: 0
+CommandOnCratePlace: []
+Damage: 0
+NBTtags: ''
