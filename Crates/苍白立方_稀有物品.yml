@@ -1,0 +1,291 @@
+Animation: Knight
+Proximity_Distance: 8
+AnimationVisibilityOption: Proximity
+Material: ENDER_CHEST
+OnlyPlaceable: true
+RewardsDontRepeat: true
+Enchanted: false
+Name: '&b&l编译器&7-&6稀有物品'
+RewardHologram:
+  - '&c你不应该看到这个...哈哈'
+Size: 1
+Lores:
+  - ' '
+KeyCrate:
+  Require: true
+  Material: TRIPWIRE_HOOK
+  MatchName: true
+  MatchLore: true
+  MatchEnchants: false
+  MatchNBT: false
+  Name: '&b&l架构模块&7-&6稀有物品'
+  Enchanted: true
+  Lores:
+    - ' '
+    - '&7拿着它对着相应的编译器右键激活编译器。'
+    - '&7输入&9/warp crates&7传送到抽卡处。'
+    - ' '
+    - '&6⭐ &f苍白立方'
+  Damage: 0
+  Glow: true
+  Amount: 1
+  ItemFlags:
+    - HIDE_ENCHANTS
+ClosedCrateText:
+  - '&b&l编译器&7-&6稀有物品'
+  - '&7(&b左键&f预览奖励内容&7)'
+  - '&7(&b右键&f开始&d编译稀有物品&7)'
+FinalMessage:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6稀有物品'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+FinalMessageToOpener:
+  - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6稀有物品'
+  - '&5&l本次奖励'
+  - '&d1: &f{ColoredReward:1}'
+  - '&7'
+  - '&3输入&c/crateshop&3获取你自己的架构模块，开始抽卡！'
+ParticleAnimations:
+  '0':
+    type: ENCHANTMENT_TABLE
+    range-x: 1.0
+    range-y: 1.0
+    range-z: 1.0
+    center-x: 0.0
+    center-y: 0.0
+    center-z: 0.0
+    speed: 20.0
+    amount: 16
+    animation: CIRCLE
+Prizes:
+  'reward_001':
+    Material: TOTEM_OF_UNDYING
+    Glow: true
+    Name: '&e不死图腾'
+    GiveConfiguratedItem: false
+    PreviewName: '&e不死图腾'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 5.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:totem_of_undying 1'
+    Chance: 5.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_002':
+    Material: TOTEM_OF_UNDYING
+    Glow: true
+    Name: '&e不死图腾 &7x2'
+    GiveConfiguratedItem: false
+    PreviewName: '&e不死图腾 &f(x2)'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 2.4%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:totem_of_undying 2'
+    Chance: 2.4
+    Amount: 2
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_003':
+    Material: ELYTRA
+    Glow: true
+    Name: '&e鞘翅'
+    GiveConfiguratedItem: false
+    PreviewName: '&e鞘翅'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 5.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:elytra 1'
+    Chance: 5.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_004':
+    Material: NETHER_STAR
+    Glow: true
+    Name: '&e下界之星'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界之星'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 3%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:nether_star 1'
+    Chance: 3.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_005':
+    Material: NETHER_STAR
+    Glow: true
+    Name: '&e下界之星 &7x2'
+    GiveConfiguratedItem: false
+    PreviewName: '&e下界之星 &f(x2)'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 0.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:nether_star 2'
+    Chance: 0.9
+    Amount: 2
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_006':
+    Material: ENCHANTED_GOLDEN_APPLE
+    Glow: true
+    Name: '&e附魔金苹果'
+    GiveConfiguratedItem: false
+    PreviewName: '&e附魔金苹果'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 8.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:enchanted_golden_apple 1'
+    Chance: 8.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_007':
+    Material: ENCHANTED_GOLDEN_APPLE
+    Glow: true
+    Name: '&e附魔金苹果 &7x2'
+    GiveConfiguratedItem: false
+    PreviewName: '&e附魔金苹果 &f(x2)'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 3.6%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:enchanted_golden_apple 2'
+    Chance: 3.6
+    Amount: 2
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_008':
+    Material: HEAVY_CORE
+    Glow: true
+    Name: '&e重锤沉重核心'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤沉重核心'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 5.9%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:heavy_core 1'
+    Chance: 5.9
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_009':
+    Material: HEAVY_CORE
+    Glow: true
+    Name: '&e重锤沉重核心 &7x2'
+    GiveConfiguratedItem: false
+    PreviewName: '&e重锤沉重核心 &f(x2)'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 2.4%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:heavy_core 2'
+    Chance: 2.4
+    Amount: 2
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_010':
+    Material: SNIFFER_EGG
+    Glow: true
+    Name: '&e嗅探兽蛋'
+    GiveConfiguratedItem: false
+    PreviewName: '&e嗅探兽蛋'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 4.5%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:sniffer_egg 1'
+    Chance: 4.5
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_011':
+    Material: NAUTILUS_SHELL
+    Glow: true
+    Name: '&e鹦鹉螺壳 &7x3'
+    GiveConfiguratedItem: false
+    PreviewName: '&e鹦鹉螺壳 &f(x3)'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 14.8%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:nautilus_shell 3'
+    Chance: 14.8
+    Amount: 3
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_012':
+    Material: CONDUIT
+    Glow: true
+    Name: '&e潮涌核心'
+    GiveConfiguratedItem: false
+    PreviewName: '&e潮涌核心'
+    PreviewLores:
+      - '&7一件稀有物品'
+      - ''
+      - '&7概率： 27%'
+    Commands:
+      - 'minecraft:give {player_name} minecraft:conduit 1'
+    Chance: 27.0
+    Amount: 1
+    ItemFlags: []
+    LinkedRewards: []
+    Damage: 0
+  'reward_013':
+    Material: EMERALD
+    Glow: true
+    Name: '&a再来一次 &7[1000游戏货币]'
+    GiveConfiguratedItem: false
+    PreviewName: '&a再来一次 &f(1000游戏货币)'
+    PreviewLores:
+      - '&7一份补偿奖励'
+      - ''
+      - '&7概率： 14.8%'
+    Commands:
+      - 'eco give {player_name} 1000'
+    Chance: 14.8
+    Amount: 1
+    ItemFlags:
+      - HIDE_ENCHANTS
+    LinkedRewards: []
+    Damage: 0
+Glow: false
+Amount: 1
+MessagesToPlayer: []
+PrizeSize: 0
+CommandOnCratePlace: []
+Damage: 0
+NBTtags: ''

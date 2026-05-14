@@ -2,3 +2,4 @@ locations:
 - world=world,x=5.0,y=-2.0,z=10.0,crate=苍白立方_武器,direction=EAST
 - world=world,x=-2.0,y=-2.0,z=12.0,crate=苍白立方_装备,direction=SOUTH
 - world=world,x=-5.0,y=-2.0,z=10.0,crate=苍白立方_工具,direction=SOUTH
+- world=world,x=2.0,y=-2.0,z=12.0,crate=苍白立方_稀有物品,direction=SOUTH
