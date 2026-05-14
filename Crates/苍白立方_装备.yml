@@ -34,7 +34,7 @@ KeyCrate:
 ClosedCrateText:
   - '&b&l编译器&7-&6装备'
   - '&7(&b左键&f预览奖励内容&7)'
-  - '&7(&b右键&f开始&d编译装备&7)'
+  - '&7(&b右键&f开始&d编译模块&7)'
 FinalMessage:
   - '&b&l苍白立方编译&f: &a{player_name}  &f单抽 &f了一个 &b&l编译器&7-&6装备'
   - '&5&l本次奖励'
